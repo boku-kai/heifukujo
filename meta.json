@@ -1,0 +1,39 @@
+{
+ "id": "w360",
+ "repo": "heifukujo",
+ "repository": "https://github.com/boku-kai/heifukujo",
+ "title": "平復帖",
+ "writer": "陸機",
+ "script": "草書",
+ "era": "西晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/cm-w360",
+   "title": "平復帖 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E6%9C%BA%E8%8D%89%E9%9A%B6%E5%B9%B3%E5%A4%8D%E5%B8%96%E5%8D%B7.png",
+   "credit": "Wikimedia Commons 「陆机草隶平复帖卷.png」 Lu Ji / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w360/images/001.jpg",
+     "thumb": "books/cm-w360/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4796,
+     "height": 2534,
+     "rect": [
+      1120,
+      0,
+      2155,
+      2534
+     ]
+    }
+   ]
+  }
+ ]
+}
