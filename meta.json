@@ -15,6 +15,45 @@
  "images": [],
  "books": [
   {
+   "dir": "ndl/1140496",
+   "title": "昭和法帖大系.巻9",
+   "year": 1942,
+   "source": "https://dl.ndl.go.jp/pid/1140496",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140496/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140496/images/031-1.jpg",
+     "thumb": "ndl/1140496/thumbs/031-1.jpg",
+     "frame": 31,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140496/R0000031",
+     "width": 3340,
+     "height": 2759,
+     "rect": [
+      1735,
+      335,
+      1230,
+      2095
+     ]
+    },
+    {
+     "file": "ndl/1140496/images/031-2.jpg",
+     "thumb": "ndl/1140496/thumbs/031-2.jpg",
+     "frame": 31,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140496/R0000031",
+     "width": 3340,
+     "height": 2759,
+     "rect": [
+      620,
+      335,
+      940,
+      2095
+     ]
+    }
+   ]
+  },
+  {
    "dir": "books/cm-w360",
    "title": "平復帖 (Wikimedia Commons)",
    "source": "https://commons.wikimedia.org/wiki/File:%E9%99%86%E6%9C%BA%E8%8D%89%E9%9A%B6%E5%B9%B3%E5%A4%8D%E5%B8%96%E5%8D%B7.png",
