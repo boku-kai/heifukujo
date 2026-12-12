@@ -73,6 +73,27 @@
      ]
     }
    ]
+  },
+  {
+   "dir": "books/cm-w360-2",
+   "title": "平復帖 秋碧堂帖の拓本 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E4%B9%A6%E5%B9%B3%E5%A4%8D%E5%B8%96%E6%8B%93%E6%9C%AC.jpg",
+   "credit": "Wikimedia Commons 「草书平复帖拓本.jpg」 Lu Ji / Public domain (上海博物館)",
+   "frames": [
+    {
+     "file": "books/cm-w360-2/images/001.jpg",
+     "thumb": "books/cm-w360-2/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2256,
+     "height": 2784,
+     "rect": [
+      0,
+      0,
+      2256,
+      2784
+     ]
+    }
+   ]
   }
  ]
 }

@@ -21,6 +21,7 @@
 | フォルダ | 本 | 面数 | 出典・権利 |
 |---|---|---|---|
 | [books/cm-w360/](books/cm-w360/) | 平復帖 (Wikimedia Commons) | 1 | [Wikimedia Commons 「陆机草隶平复帖卷.png」 Lu Ji / Public domain](https://commons.wikimedia.org/wiki/File:%E9%99%86%E6%9C%BA%E8%8D%89%E9%9A%B6%E5%B9%B3%E5%A4%8D%E5%B8%96%E5%8D%B7.png) |
+| [books/cm-w360-2/](books/cm-w360-2/) | 平復帖 秋碧堂帖の拓本 (Wikimedia Commons) | 1 | [Wikimedia Commons 「草书平复帖拓本.jpg」 Lu Ji / Public domain (上海博物館)](https://commons.wikimedia.org/wiki/File:%E8%8D%89%E4%B9%A6%E5%B9%B3%E5%A4%8D%E5%B8%96%E6%8B%93%E6%9C%AC.jpg) |
 
 - `books/<名前>/images/` は元の面の原寸から切り抜いたもの (縮めていません)、`thumbs/` は幅 500px のサムネイルです。
 
